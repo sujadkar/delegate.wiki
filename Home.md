@@ -1,7 +1,7 @@
 Liskov Substitution Principle
 
 
-   public interface ICustomer
+`   public interface ICustomer
     {
         void GetDiscount();
     }
@@ -28,3 +28,4 @@ Liskov Substitution Principle
             customer = new SilverCustomer();
             customer.GetDiscount();
      }
+`
