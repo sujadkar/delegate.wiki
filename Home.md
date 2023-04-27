@@ -1,10 +1,15 @@
 Liskov Substitution Principle
 
 
-`   public interface ICustomer
+`   
+
+
+    public interface ICustomer
     {
         void GetDiscount();
     }
+
+
     public class GoldCustomer : ICustomer
     {
         public void GetDiscount()
@@ -20,8 +25,8 @@ Liskov Substitution Principle
             Console.WriteLine("SilverCustomer");
         }
     }
-        static void Main(string[] args)
-        {
+    static void Main(string[] args)
+    {
             ICustomer customer = new GoldCustomer();
             customer.GetDiscount();
 
